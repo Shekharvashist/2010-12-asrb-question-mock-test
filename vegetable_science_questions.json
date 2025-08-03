@@ -1,0 +1,246 @@
+{
+  "NET_2011": [
+    {
+      "id": 1,
+      "question": "NRC Seed spices is located at",
+      "options": [
+        "Ajmer, Rajasthan",
+        "Solan, Himachal Pradesh",
+        "New Delhi",
+        "Bangalore"
+      ],
+      "correct": 0,
+      "explanation": "NRC Seed Spices is located at Tabaji Farm, Ajmer, Rajasthan."
+    },
+    {
+      "id": 2,
+      "question": "NRC Mushroom is located at",
+      "options": [
+        "Ajmer, Rajasthan",
+        "Solan, Himachal Pradesh",
+        "New Delhi",
+        "Bangalore"
+      ],
+      "correct": 1,
+      "explanation": "NRC Mushroom is located at Solan, Himachal Pradesh."
+    },
+    {
+      "id": 3,
+      "question": "Bougainvillea belongs to family",
+      "options": [
+        "Rutaceae",
+        "Nictaginaceae",
+        "Solanaceae",
+        "Malvaceae"
+      ],
+      "correct": 1,
+      "explanation": "Bougainvillea belongs to family Nictaginaceae."
+    },
+    {
+      "id": 4,
+      "question": "Which of the following is not a tree species?",
+      "options": [
+        "Mango",
+        "Bougainvillea",
+        "Neem",
+        "Banyan"
+      ],
+      "correct": 1,
+      "explanation": "Bougainvillea is a shrub/climber, not a tree species."
+    },
+    {
+      "id": 5,
+      "question": "Citrus belongs to family",
+      "options": [
+        "Rutaceae",
+        "Rosaceae",
+        "Malvaceae",
+        "Solanaceae"
+      ],
+      "correct": 0,
+      "explanation": "Citrus belongs to family Rutaceae."
+    },
+    {
+      "id": 6,
+      "question": "Good setting of jam requires",
+      "options": [
+        "High pulp",
+        "Low pulp",
+        "High sugar only",
+        "High acid only"
+      ],
+      "correct": 0,
+      "explanation": "Good setting of jam requires high pulp content."
+    },
+    {
+      "id": 7,
+      "question": "Good quality jelly can be made from fruits rich in",
+      "options": [
+        "Sugar only",
+        "Pectin and Acid",
+        "Water",
+        "Fiber"
+      ],
+      "correct": 1,
+      "explanation": "Jelly requires pectin for gel formation and acid for proper setting."
+    },
+    {
+      "id": 8,
+      "question": "Cementing material in soil responsible for aggregation of soil particles is",
+      "options": [
+        "Clay",
+        "Sand",
+        "Humus",
+        "Silt"
+      ],
+      "correct": 2,
+      "explanation": "Humus acts as a cementing material that helps in soil aggregation."
+    },
+    {
+      "id": 9,
+      "question": "UPOV act 1991 deals with",
+      "options": [
+        "Seed certification",
+        "Protection of new plant varieties",
+        "Pesticide regulation",
+        "Organic farming"
+      ],
+      "correct": 1,
+      "explanation": "UPOV (Union for Protection of New Varieties of Plants) Act 1991 deals with protection of new plant varieties."
+    },
+    {
+      "id": 10,
+      "question": "Central Drug Research Institute is located at",
+      "options": [
+        "New Delhi",
+        "Mumbai",
+        "Lucknow, Uttar Pradesh",
+        "Bangalore"
+      ],
+      "correct": 2,
+      "explanation": "Central Drug Research Institute is located at Lucknow, Uttar Pradesh."
+    }
+  ],
+  "NET_2012": [
+    {
+      "id": 11,
+      "question": "The oil cakes used for animal feed should be rich in",
+      "options": [
+        "Carbohydrates",
+        "Protein content",
+        "Fat",
+        "Fiber"
+      ],
+      "correct": 1,
+      "explanation": "Oil cakes are valuable for animal feed due to their high protein content."
+    },
+    {
+      "id": 12,
+      "question": "Root knot nematodes are",
+      "options": [
+        "Ectoparasites",
+        "Endoparasites",
+        "Free living",
+        "Saprophytes"
+      ],
+      "correct": 1,
+      "explanation": "Root knot nematodes are endoparasites that live inside plant roots."
+    },
+    {
+      "id": 13,
+      "question": "The seed act was enacted during",
+      "options": [
+        "1965",
+        "1966",
+        "1967",
+        "1968"
+      ],
+      "correct": 1,
+      "explanation": "The Seed Act was enacted in 1966."
+    },
+    {
+      "id": 14,
+      "question": "ISTA headquarters is located at",
+      "options": [
+        "Geneva, Switzerland",
+        "Basserdorf, Switzerland",
+        "Paris, France",
+        "London, UK"
+      ],
+      "correct": 1,
+      "explanation": "ISTA (International Seed Testing Association) headquarters is located at Basserdorf, Switzerland."
+    },
+    {
+      "id": 15,
+      "question": "The largest fruit and vegetable producing countries are",
+      "options": [
+        "India and USA",
+        "China and India",
+        "USA and Brazil",
+        "China and USA"
+      ],
+      "correct": 1,
+      "explanation": "China is the largest and India is the second largest fruit and vegetable producing countries."
+    },
+    {
+      "id": 16,
+      "question": "Biodiversity act was enacted in",
+      "options": [
+        "2001",
+        "2002",
+        "2003",
+        "2004"
+      ],
+      "correct": 1,
+      "explanation": "Biodiversity Act was enacted in 2002."
+    },
+    {
+      "id": 17,
+      "question": "National Biodiversity Authority is located at",
+      "options": [
+        "New Delhi",
+        "Mumbai",
+        "Chennai, Tamil Nadu",
+        "Bangalore"
+      ],
+      "correct": 2,
+      "explanation": "National Biodiversity Authority is located at Chennai, Tamil Nadu."
+    },
+    {
+      "id": 18,
+      "question": "The vegetable containing compound that acts against cancer is",
+      "options": [
+        "Cabbage",
+        "Broccoli",
+        "Cauliflower",
+        "Spinach"
+      ],
+      "correct": 1,
+      "explanation": "Broccoli contains sulforaphane and other compounds that have anti-cancer properties."
+    },
+    {
+      "id": 19,
+      "question": "Rice grain is deficient in",
+      "options": [
+        "Carbohydrates",
+        "Lysine",
+        "Starch",
+        "Fiber"
+      ],
+      "correct": 1,
+      "explanation": "Rice grain is deficient in the essential amino acid lysine."
+    },
+    {
+      "id": 20,
+      "question": "Quality protein maize enriched by lysine and tryptophan was developed by",
+      "options": [
+        "Dr. Norman Borlaug",
+        "Dr. Surinder Vasal",
+        "Dr. M.S. Swaminathan",
+        "Dr. Verghese Kurien"
+      ],
+      "correct": 1,
+      "explanation": "Quality Protein Maize was developed by Dr. Surinder Vasal and Dr. Evangelina Villegas."
+    }
+  ]
+}
